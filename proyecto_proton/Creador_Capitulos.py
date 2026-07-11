@@ -128,6 +128,6 @@ def limpiar_nombre(texto: str) -> str:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Crea carpetas de capítulos y fusiona archivos MP3 por parte.")
-    parser.add_argument("--root", default="Proyecto Proton", help="Carpeta raíz donde están los MP3 de capítulos")
+    parser.add_argument("--root", default="data", help="Carpeta raíz donde están los MP3 de capítulos")
     args = parser.parse_args()
     procesar_directorio(Path(args.root))

@@ -27,6 +27,7 @@ wheels/
 .venv
 env/
 venv/
+xtts_env/
 ENV/
 env.bak/
 venv.bak/
